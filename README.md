@@ -1,1 +1,2 @@
-# Nutriwise
+# Nutriwise v1.0
+A free, local-first nutrition diary PWA. Upload all files to the root of a public GitHub repository, enable GitHub Pages from main /(root), open the published URL in Safari, and add to Home Screen. No API key or server needed. Data is local to browser; export backups. Online searches use Open Food Facts (ODbL); verify labels. Native BarcodeDetector is browser-dependent and may not be available on iPhone; manual barcode entry works when online. This version uses manual nutrition goals, meal plans and pantry entries; USDA integration, reliable cross-browser camera scanning, automated meal generation and app sync are not yet implemented. No clinical advice. 
